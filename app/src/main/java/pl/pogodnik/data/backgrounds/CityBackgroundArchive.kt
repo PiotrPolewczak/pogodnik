@@ -144,7 +144,10 @@ class CityBackgroundArchive(
             val targetDir = store.dirFor(cityId, style)
             targetDir.mkdirs()
             // Zestaw z paczki zastępuje poprzedni w całości (np. 6 scen po wcześniejszych 18).
-            targetDir.listFiles()?.filter { it.isFile && ALLOWED_WEBP_REGEX.matches(it.name) }?.forEach { it.delete() }
+            // Razem z zapisami wznawianych zadań kie.ai, żeby nie odebrać obrazu sprzed importu.
+            targetDir.listFiles()?.filter {
+                it.isFile && (ALLOWED_WEBP_REGEX.matches(it.name) || it.name.endsWith(CityBackgroundStore.PENDING_TASK_SUFFIX))
+            }?.forEach { it.delete() }
             normalized.listFiles()?.filter { it.isFile && ALLOWED_WEBP_REGEX.matches(it.name) }?.forEach { file ->
                 val target = File(targetDir, file.name)
                 try {

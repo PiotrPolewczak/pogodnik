@@ -132,17 +132,50 @@ class CityBackgroundsReviewFixesTest {
     }
 
     @Test
-    fun `deleteScene removes both files and the manifest entry`() = runTest {
+    fun `deleteScene removes both files, the pending task and the manifest entry`() = runTest {
         val store = CityBackgroundStore(File(tempDir, "store-del"))
         val scene = BackgroundScene.SAMPLE
-        store.fileFor("lodz", "photo", scene).apply { parentFile!!.mkdirs(); writeBytes(byteArrayOf(1)) }
-        store.fileFor("lodz", "photo", scene, wide = true).writeBytes(byteArrayOf(1))
-        store.recordScene("lodz", "Łódź", "photo", CityBackgroundPack.BASIC_6, scene, CitySceneMeta(model = "z-image"))
+        val other = BackgroundScene(WeatherIconCategory.SNOW, true)
+        listOf(scene, other).forEach { s ->
+            store.fileFor("lodz", "photo", s).apply { parentFile!!.mkdirs(); writeBytes(byteArrayOf(1)) }
+            store.fileFor("lodz", "photo", s, wide = true).writeBytes(byteArrayOf(1))
+            store.recordScene("lodz", "Łódź", "photo", CityBackgroundPack.BASIC_6, s, CitySceneMeta(model = "z-image"))
+        }
+        val task = pendingTask(store, scene).apply { writeText("z-image|job-old") }
 
         store.deleteScene("lodz", "photo", scene)
         assertFalse(store.fileFor("lodz", "photo", scene).exists())
         assertFalse(store.fileFor("lodz", "photo", scene, wide = true).exists())
-        assertTrue(store.readManifest("lodz", "photo")!!.scenes.isEmpty())
+        assertFalse("zapis zadania do wznowienia usunięty", task.exists())
+        assertEquals(setOf(other.key), store.readManifest("lodz", "photo")!!.scenes.keys)
+    }
+
+    @Test
+    fun `deleting the last scene removes the whole set from the saved list`() = runTest {
+        val store = CityBackgroundStore(File(tempDir, "store-last"))
+        val scene = BackgroundScene.SAMPLE
+        store.fileFor("lodz", "photo", scene).apply { parentFile!!.mkdirs(); writeBytes(byteArrayOf(1)) }
+        store.recordScene("lodz", "Łódź", "photo", CityBackgroundPack.BASIC_6, scene, CitySceneMeta(model = "z-image"))
+
+        store.deleteScene("lodz", "photo", scene)
+        assertTrue(store.listSaved().isEmpty())
+        assertFalse(store.dirFor("lodz", "photo").exists())
+    }
+
+    @Test
+    fun `import drops pending kie ai tasks of the replaced set`() = runTest {
+        val store = CityBackgroundStore(File(tempDir, "store-imp-task"))
+        val task = pendingTask(store, BackgroundScene.SAMPLE).apply { parentFile!!.mkdirs(); writeText("z-image|job-old") }
+        val result = CityBackgroundArchive(store).importZip(
+            "lodz", "Łódź", "photo", ByteArrayInputStream(zipOf("bg_clear_day.webp" to webp(900, 1600))),
+        )
+        assertTrue(result is CityBackgroundImportResult.Imported)
+        assertFalse(task.exists())
+    }
+
+    private fun pendingTask(store: CityBackgroundStore, scene: BackgroundScene): File {
+        val portrait = store.fileFor("lodz", "photo", scene)
+        return File(portrait.parentFile, portrait.name + CityBackgroundStore.PENDING_TASK_SUFFIX)
     }
 
     @Test

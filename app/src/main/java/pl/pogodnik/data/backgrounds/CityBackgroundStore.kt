@@ -242,8 +242,19 @@ class CityBackgroundStore(val rootDir: File) {
     /** Usuwa jedną scenę (portret + kadr widżetu) i jej wpis w manifeście — np. po zgłoszeniu obrazu AI. */
     suspend fun deleteScene(cityId: String, style: String, scene: BackgroundScene) = mutex.withLock {
         withContext(Dispatchers.IO) {
-            fileFor(cityId, style, scene, wide = false).delete()
+            val portrait = fileFor(cityId, style, scene, wide = false)
+            portrait.delete()
             fileFor(cityId, style, scene, wide = true).delete()
+            // Zapis wznawianego zadania kie.ai — inaczej „Wygeneruj ponownie” odebrałby usunięty obraz.
+            File(portrait.parentFile, "${portrait.name}$PENDING_TASK_SUFFIX").delete()
+            val styleDir = dirFor(cityId, style)
+            if (styleDir.listFiles()?.none { it.isFile && it.name.startsWith("bg_") && it.name.endsWith(".webp") } != false) {
+                // Ostatnia scena: bez pustego wpisu „0/6” na liście zapisanych.
+                styleDir.deleteRecursively()
+                val cityDir = File(rootDir, safeSegment(cityId))
+                if (cityDir.isDirectory && cityDir.listFiles().isNullOrEmpty()) cityDir.delete()
+                return@withContext
+            }
             val target = manifestFileFor(cityId, style)
             val current = target.takeIf { it.isFile }?.let {
                 runCatching { AppJson.decodeFromString(CityBackgroundManifest.serializer(), it.readText()) }.getOrNull()
@@ -274,6 +285,9 @@ class CityBackgroundStore(val rootDir: File) {
 
     companion object {
         const val MANIFEST_FILE = "manifest.json"
+
+        /** `<scena>.webp.task` — model i `taskId` zleconego zadania kie.ai do wznowienia (`CityBackgroundWorker`). */
+        const val PENDING_TASK_SUFFIX = ".task"
         private val UNSAFE_CHARS = Regex("[^A-Za-z0-9._-]")
 
         /** Bezpieczna nazwa podkatalogu (nigdy pusta ani `..`). */

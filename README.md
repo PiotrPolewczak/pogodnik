@@ -3,8 +3,9 @@
 [![CI](https://github.com/PiotrPolewczak/pogodnik/actions/workflows/ci.yml/badge.svg)](https://github.com/PiotrPolewczak/pogodnik/actions/workflows/ci.yml)
 
 Polska aplikacja pogodowa na Androida (13+), projektowana pod składane telefony — od wąskiego ekranu zewnętrznego
-po szeroki ekran główny Galaxy Z Fold. Bezpłatna, bez reklam, kont i analityki; korzysta wyłącznie z otwartych,
-publicznych źródeł danych.
+po szeroki ekran główny Galaxy Z Fold. Bezpłatna, bez reklam, kont i analityki; prognozy pochodzą z otwartych,
+publicznych źródeł danych. Usługi wymagające klucza (trasy OpenRouteService, tła miast z kie.ai) są opcjonalne
+i działają wyłącznie z własnym kluczem użytkownika.
 
 ## Zrzuty ekranu
 
@@ -34,6 +35,8 @@ Ekran główny rozłożonego telefonu (Kraków) i ekran zewnętrzny:
 - Mapy radaru, opadów, chmur, wiatru, temperatury i jakości powietrza (Windy.com, Airly) w karcie przeglądarki.
 - Motywy (jasny, ciemny, OLED, niebieski, mono), zestawy ikon, ilustrowane tła pogodowe w 4 stylach,
   tryb wysokiej czytelności; eksport i import ustawień.
+- **Tła dla zapisanych miast** (opcjonalnie): obrazy AI generowane przez kie.ai na koncie i z kluczem użytkownika
+  (zamknięty opis sceny, bez wolnego tekstu), import i eksport paczek `.zip`, zgłaszanie i usuwanie obrazu w aplikacji.
 
 ## Warianty
 
@@ -63,13 +66,14 @@ To samo uruchamia [CI](.github/workflows/ci.yml) przy każdym pushu i pull reque
   wyłącznie do buildów **debug** jako domyślny klucz tras; zadania `verify<Wariant>HasNoDevKeys` przerywają build
   wydania, który by go zawierał. Użytkownicy wpisują własny klucz w *Ustawienia › Trasy*.
 - **Tła pogodowe** generuje narzędzie deweloperskie [`tools/backgrounds/generate.py`](tools/backgrounds/generate.py)
-  (model Z-Image przez API kie.ai, klucz w `.kei_api_key` / `KIE_API_KEY`); aplikacja nie łączy się z kie.ai.
+  (model Z-Image przez API kie.ai, klucz w `.kei_api_key` / `KIE_API_KEY`) — klucz dewelopera nie trafia do aplikacji.
+  Aplikacja łączy się z kie.ai tylko przy tłach dla miast, z kluczem wpisanym przez użytkownika.
 
 ## Struktura
 
 - `app/src/main/java/pl/pogodnik/` — `data/<źródło>` (klienci API z wstrzykiwanym adresem bazowym), `domain`,
   `ui/<ekran>`, `widget`, `work`, `distribution` (różnice wariantów), kod OTA w `app/src/direct/`.
-- `openspec/specs/` — wymagania (OpenSpec); `openspec/changes/` — zmiany w toku i archiwum.
+- `openspec/specs/` — wymagania (OpenSpec); `openspec/changes/` — zmiany w toku.
 
 ## Dane, licencje i prywatność
 

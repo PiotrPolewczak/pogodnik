@@ -152,7 +152,7 @@ class CityBackgroundWorker(
                 val raw = File(rawTmpDir, "${System.nanoTime()}.img")
                 // Zlecone (opłacone) zadanie kie.ai przeżywa przerwanie pracy przez system (limit ~10 min):
                 // po wznowieniu najpierw odbieramy jego wynik zamiast płacić za nowe.
-                val taskFile = File(portraitDest.parentFile, "${portraitDest.name}.task")
+                val taskFile = File(portraitDest.parentFile, "${portraitDest.name}${CityBackgroundStore.PENDING_TASK_SUFFIX}")
                 val pending = taskFile.takeIf { it.isFile }?.readText()?.split('|')
                     ?.takeIf { it.size == 2 && it[0] == chosenModel }?.get(1)
                 try {
@@ -169,6 +169,13 @@ class CityBackgroundWorker(
                 } catch (e: pl.pogodnik.data.backgrounds.KieAiException) {
                     // Błąd sieci / limit czasu: zadanie mogło się udać — zostawiamy je do wznowienia.
                     if (e.reason != KieAiErrorReason.NETWORK_ERROR && e.reason != KieAiErrorReason.TIMEOUT) taskFile.delete()
+                    throw e
+                } catch (e: kotlinx.coroutines.CancellationException) {
+                    // Przerwanie przez system: zadanie zostaje do wznowienia.
+                    throw e
+                } catch (e: Exception) {
+                    // Np. uszkodzony obraz z kie.ai, którego nie da się przetworzyć — ponowienie zleci nowe zadanie.
+                    taskFile.delete()
                     throw e
                 } finally {
                     raw.delete()

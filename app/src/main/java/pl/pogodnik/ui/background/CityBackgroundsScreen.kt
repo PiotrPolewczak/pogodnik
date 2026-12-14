@@ -12,6 +12,8 @@ import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
@@ -647,6 +649,7 @@ private fun SamplePreviewRow(
 }
 
 /** Pełnoekranowa galeria wygenerowanych scen: cały obraz 9:16 lub kadr widżetu 1,6:1 bez przycinania. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun SceneLightboxDialog(
     cityName: String,
@@ -704,10 +707,13 @@ private fun SceneLightboxDialog(
                             color = Color.White.copy(alpha = 0.72f),
                         )
                     }
-                    TextButton(onClick = { askReport = true }) { Text("Zgłoś / usuń") }
                     TextButton(onClick = onDismiss) { Text("Zamknij") }
                 }
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                // FlowRow: na ekranie zewnętrznym (360 dp) przycisk zgłoszenia przechodzi do nowej linii zamiast ściskać tytuł.
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    itemVerticalAlignment = Alignment.CenterVertically,
+                ) {
                     FilterChip(
                         selected = !showWide,
                         onClick = { showWide = false },
@@ -718,6 +724,7 @@ private fun SceneLightboxDialog(
                         onClick = { showWide = true },
                         label = { Text("Widżet (1,6:1)") },
                     )
+                    TextButton(onClick = { askReport = true }) { Text("Zgłoś / usuń") }
                 }
                 Box(
                     Modifier

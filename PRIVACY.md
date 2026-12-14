@@ -1,6 +1,6 @@
 # Polityka prywatności — Pogodnik
 
-*Obowiązuje od: 2026-11-25 · aplikacja: Pogodnik (`pl.pogodnik`) · kod źródłowy: <https://github.com/PiotrPolewczak/pogodnik>*
+*Obowiązuje od: 2026-12-14 · aplikacja: Pogodnik (`pl.pogodnik`) · kod źródłowy: <https://github.com/PiotrPolewczak/pogodnik>*
 
 Pogodnik to bezpłatna aplikacja pogodowa o otwartym kodzie. **Nie ma kont użytkowników, reklam, analityki,
 raportowania awarii ani własnego serwera.** Autor aplikacji nie otrzymuje żadnych danych o użytkownikach.
@@ -38,7 +38,7 @@ Pogodnik nie wysyła im identyfikatorów urządzenia, kontaktów, plików ani in
 
 - Ustawienia, lista miast, układy widżetów i pamięć podręczna prognoz są zapisane wyłącznie w pamięci aplikacji.
 - Klucze API OpenRouteService i kie.ai (jeśli je podasz) są zaszyfrowane kluczem z systemowego magazynu Android Keystore,
-  nie trafia do kopii zapasowej i nie da się go odczytać na innym urządzeniu.
+  nie trafiają do kopii zapasowej i nie da się ich odczytać na innym urządzeniu.
 - Systemowa kopia zapasowa Androida (jeśli ją włączysz) obejmuje tylko ustawienia, listę miast i układy widżetów Widget Studio.
 - Eksport ustawień tworzy plik JSON w miejscu, które sam wskażesz; nie zawiera kluczy API.
 - Tła miast (wygenerowane lub zaimportowane) leżą w pamięci aplikacji, poza kopią zapasową; eksport ZIP zapisuje je
@@ -69,7 +69,7 @@ data. The app sends location coordinates and search text directly over HTTPS to 
 or a user-provided OSRM server) solely to show forecasts, place names and routes. Only if the user enters their own kie.ai
 API key and requests city backgrounds, the saved city name (with region and country) is sent to kie.ai inside a fixed
 image prompt. Location permission is optional and
-foreground-only. Settings stay on the device; an optional OpenRouteService and kie.ai API keys are encrypted with Android Keystore
+foreground-only. Settings stay on the device; optional OpenRouteService and kie.ai API keys are encrypted with Android Keystore
 and excluded from backups. Contact: GitHub Issues.
 
 ---
@@ -86,7 +86,7 @@ and excluded from backups. Contact: GitHub Issues.
 | Dane osobowe, finansowe, zdrowotne, wiadomości, zdjęcia, pliki, kalendarz, kontakty | **Nie** (obrazy teł miast powstają na koncie kie.ai użytkownika i zostają na telefonie — aplikacja nie przesyła zdjęć użytkownika) |
 | Identyfikatory urządzenia lub inne, informacje o aplikacji i wydajności (dzienniki awarii, diagnostyka) | **Nie** |
 | Reklamy / analityka / marketing | **Nie** |
-| Polityka prywatności (URL) | adres GitHub Pages tego pliku (ustawiany przy publikacji, zad. 3.4) |
+| Polityka prywatności (URL) | <https://github.com/PiotrPolewczak/pogodnik/blob/main/PRIVACY.md> |
 
 Uwaga: odpowiedzi są celowo zachowawcze — przesłanie współrzędnych do zewnętrznej usługi pogodowej oznaczamy jako
 „udostępnianie”, bo usługodawcy (Open-Meteo, OSMF, HeiGIT, kie.ai) nie działają na zlecenie autora aplikacji.

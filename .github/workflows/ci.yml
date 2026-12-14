@@ -46,8 +46,8 @@ jobs:
       # Bez keystore.properties powstaje niepodpisany APK. Do assemblePlayRelease są podpięte kontrole:
       # verifyPlayReleasePermissions (brak REQUEST_INSTALL_PACKAGES / SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM),
       # verifyPlayReleaseBackgrounds (komplet wbudowanych teł WebP, keep.xml) i verifyPlayReleaseHasNoDevKeys.
-      - name: Wydanie Google Play z kontrolami
-        run: ./gradlew --no-daemon :app:assemblePlayRelease
+      - name: Wydanie Google Play (APK i AAB) z kontrolami
+        run: ./gradlew --no-daemon :app:assemblePlayRelease :app:bundlePlayRelease
 
       - name: Raporty po błędzie
         if: failure()

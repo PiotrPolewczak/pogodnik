@@ -2,15 +2,17 @@
   {
     "versionCode": 1,
     "versionName": "0.1.0",
-    "date": "2026-11-25",
+    "date": "2026-12-14",
     "changes": [
-      "Prognoza z Open-Meteo (ICON, ECMWF, GFS), MET Norway i eksperymentalnie ICM UM; tryb scalony i porównanie modeli",
+      "Pierwsze publiczne wydanie (Apache-2.0)",
+      "Prognoza z Open-Meteo (ICON, ECMWF, GFS) i MET Norway; tryb scalony i porównanie modeli",
       "Ostrzeżenia IMGW dla powiatu, jakość powietrza GIOŚ, pomiary stacji synoptycznych",
-      "Adaptacyjny ekran pod Galaxy Z Fold 6 z edytorem kafelków i tłami pogodowymi",
-      "Widżety w stylu karty Home Assistant, karta pogody na ekranie blokady",
+      "Adaptacyjny ekran pod składane telefony (Galaxy Z Fold) z edytorem kafelków i ilustrowanymi tłami pogodowymi",
+      "Widżety w 4 rozmiarach, Widget Studio i karta pogody na ekranie blokady",
       "Odświeżanie w tle, alerty (deszcz, burza, gołoledź, IMGW) i poranny skrót",
-      "Pogoda na trasie z linku Google Maps",
-      "Mapy Windy i Airly"
+      "Pogoda na trasie z linku Google Maps (OpenRouteService z własnym kluczem albo własny OSRM)",
+      "Opcjonalne tła dla zapisanych miast z kie.ai (własny klucz), import i eksport paczek ZIP",
+      "Mapy Windy i Airly w karcie przeglądarki"
     ]
   }
 ]
