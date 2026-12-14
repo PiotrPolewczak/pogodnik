@@ -6,6 +6,23 @@ Polska aplikacja pogodowa na Androida (13+), projektowana pod składane telefony
 po szeroki ekran główny Galaxy Z Fold. Bezpłatna, bez reklam, kont i analityki; korzysta wyłącznie z otwartych,
 publicznych źródeł danych.
 
+## Zrzuty ekranu
+
+Ekran główny rozłożonego telefonu (Kraków) i ekran zewnętrzny:
+
+<p>
+  <img src="docs/screenshots/ekran-glowny-rozlozony.png" alt="Ekran główny na rozłożonym telefonie: bieżąca pogoda, 24 godziny, kolejne dni, wiatr, ciśnienie i jakość powietrza" width="62%">
+  <img src="docs/screenshots/ekran-zewnetrzny.png" alt="Ekran główny na wąskim ekranie zewnętrznym" width="30%">
+</p>
+
+| Ostrzeżenie IMGW | Porównanie modeli |
+|---|---|
+| ![Ostrzeżenie IMGW przed opadami marznącymi we Wrocławiu](docs/screenshots/ostrzezenie-imgw.png) | ![Porównanie prognoz ICON, ECMWF, GFS i MET Norway z rozrzutem](docs/screenshots/porownanie-modeli.png) |
+
+| Pogoda na trasie | Ustawienia |
+|---|---|
+| ![Pogoda na trasie Kraków → Zakopane z prognozą na godzinę przejazdu](docs/screenshots/pogoda-na-trasie.png) | ![Ustawienia wyglądu: motywy, ikony i tła pogodowe](docs/screenshots/ustawienia.png) |
+
 ## Funkcje
 
 - Prognoza godzinowa i na 7 dni z modeli **ICON, ECMWF IFS i GFS** (Open-Meteo) z trybem scalonym i porównaniem modeli;
