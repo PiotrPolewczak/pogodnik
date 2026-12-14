@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Półprzezroczyste: na jednolitym ciemnym tle daje szary pasek, na tle pogodowym nie zlewa się z ciemnym dołem obrazka. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#40FFFFFF" />
+    <corners android:radius="4dp" />
+</shape>

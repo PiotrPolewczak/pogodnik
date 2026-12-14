@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nawigacja i akcje -->
+    <string name="ui_nav_cities">Miasta</string>
+    <string name="ui_nav_map">Mapa</string>
+    <string name="ui_nav_route">Trasa</string>
+    <string name="ui_nav_settings">Ustawienia</string>
+    <string name="ui_action_refresh">Odśwież</string>
+    <string name="ui_action_back">← Wstecz</string>
+    <string name="ui_action_add">Dodaj</string>
+    <string name="ui_action_remove">Usuń</string>
+    <string name="ui_action_retry">Spróbuj ponownie</string>
+
+    <!-- Ekran główny -->
+    <string name="ui_loading">Wczytywanie prognozy…</string>
+    <string name="ui_refreshing">Odświeżanie…</string>
+    <string name="ui_updated_at">Aktualizacja: %1$s</string>
+    <string name="ui_offline_data">%1$s — dane z %2$s</string>
+    <string name="ui_empty_no_city">Dodaj miasto lub użyj swojej lokalizacji w zakładce „Miasta”.</string>
+    <string name="ui_no_data">Brak danych</string>
+    <string name="ui_source_footer">Źródło: %1$s · pobrano %2$s</string>
+    <string name="ui_feels_like">Odczuwalna %1$s</string>
+    <string name="ui_sun_times">Wschód %1$s · Zachód %2$s</string>
+    <string name="ui_station_observation">Stacja IMGW %1$s: %2$s</string>
+    <string name="ui_warning_title">Ostrzeżenie %1$d. stopnia: %2$s</string>
+    <string name="ui_warning_validity">Obowiązuje %1$s–%2$s</string>
+    <string name="ui_attribution_imgw_short">Źródłem pochodzenia danych jest IMGW-PIB.</string>
+
+    <!-- Karty -->
+    <string name="ui_chart_title_1h">Najbliższe 24 godziny</string>
+    <string name="ui_chart_title_3h">Najbliższe 48 godzin (co 3 h)</string>
+    <string name="ui_card_wind">Wiatr</string>
+    <string name="ui_wind_gusts">Porywy %1$s</string>
+    <string name="ui_wind_max_gust_24h">Najsilniejsze porywy w 24 h: %1$s</string>
+    <string name="ui_card_pressure_uv">Ciśnienie i UV</string>
+    <string name="ui_pressure">Ciśnienie</string>
+    <string name="ui_uv">Indeks UV</string>
+    <string name="ui_humidity">Wilgotność %1$s</string>
+    <string name="ui_card_air">Jakość powietrza</string>
+    <string name="ui_card_daily">Kolejne dni</string>
+
+    <!-- Miasta -->
+    <string name="ui_search_hint">Szukaj miejscowości lub kodu XX-XXX</string>
+    <string name="ui_searching">Szukam…</string>
+    <string name="ui_my_location">Moja lokalizacja</string>
+    <string name="ui_my_location_unset">Nie ustalono jeszcze lokalizacji.</string>
+    <string name="ui_use_my_location">Użyj mojej lokalizacji</string>
+    <string name="ui_locating">Ustalanie lokalizacji…</string>
+    <string name="ui_location_denied">Brak zgody na lokalizację. Wyszukaj miasto ręcznie albo nadaj uprawnienie w ustawieniach.</string>
+    <string name="ui_location_disabled">Lokalizacja jest wyłączona w systemie.</string>
+    <string name="ui_location_unavailable">Nie udało się ustalić pozycji. Spróbuj na zewnątrz lub wyszukaj miasto ręcznie.</string>
+    <string name="ui_open_app_settings">Ustawienia aplikacji</string>
+    <string name="ui_open_location_settings">Ustawienia lokalizacji</string>
+    <string name="ui_saved_cities">Zapisane miasta (%1$d/%2$d)</string>
+
+    <!-- Mapa -->
+    <string name="ui_map_title">Mapa — %1$s</string>
+    <string name="ui_map_hint">Wybierz warstwę — mapa otworzy się w karcie przeglądarki, wycentrowana na tym mieście.</string>
+    <string name="ui_map_open">Otwórz mapę</string>
+    <string name="ui_map_no_browser">Brak przeglądarki, w której można otworzyć mapę.</string>
+    <string name="ui_map_credit_windy">Mapa: Windy.com</string>
+    <string name="ui_map_credit_airly">Mapa jakości powietrza: Airly</string>
+
+    <!-- Ustawienia -->
+    <string name="ui_settings_appearance">Wygląd</string>
+    <string name="ui_settings_gray_charts">Szare wykresy i ikony</string>
+    <string name="ui_settings_readable">Tryb wysokiej czytelności</string>
+    <string name="ui_settings_charts">Wykres i jednostki</string>
+    <string name="ui_settings_source">Źródło prognozy i odświeżanie</string>
+    <string name="ui_settings_source_hint">Tryb scalony i porównanie modeli (z MET Norway) pojawią się w kolejnym etapie.</string>
+    <string name="ui_settings_cards">Karty ekranu głównego</string>
+    <string name="ui_settings_diagnostics">Praca w tle (One UI)</string>
+    <string name="ui_battery_unrestricted">Optymalizacja baterii wyłączona — odświeżanie w tle bez ograniczeń.</string>
+    <string name="ui_battery_restricted">One UI może usypiać aplikację (Deep Sleep). W ustawieniach aplikacji → Bateria wybierz „Bez ograniczeń”.</string>
+
+    <!-- O aplikacji -->
+    <string name="ui_about_title">O aplikacji i źródła danych</string>
+    <string name="ui_version">Wersja %1$s (%2$d), kompilacja %3$s</string>
+    <string name="ui_about_privacy">Aplikacja nie zbiera telemetrii. Lokalizacja i ustawienia zostają na telefonie.</string>
+    <string name="ui_about_sources">Źródła danych</string>
+    <string name="ui_about_libraries">Biblioteki open source</string>
+    <string name="ui_edit_title">Edycja kafelków</string>
+    <string name="ui_edit_hint">Przeciągnij za pasek z nazwą, aby przestawić. Przytrzymaj ikonę, aby zobaczyć, co robi.</string>
+    <string name="ui_edit_reset">Domyślne</string>
+    <string name="ui_edit_done">Gotowe</string>
+    <string name="ui_edit_hidden_cards">Ukryte kafelki</string>
+    <string name="ui_settings_lock_screen">Ekran blokady</string>
+    <string name="ui_settings_lock_card">Karta pogody na ekranie blokady</string>
+    <string name="ui_settings_lock_card_hint">Ciche powiadomienie z temperaturą, najbliższymi godzinami i ostrzeżeniem IMGW, odświeżane razem z prognozą. Odsunięte gestem wróci przy kolejnym odświeżeniu. Aby na blokadzie widać było treść, a nie tylko ikonę: Ustawienia telefonu › Ekran blokady i AOD › Powiadomienia › styl „Szczegóły”.</string>
+    <string name="ui_settings_lock_card_denied">Brak zgody na powiadomienia — karta nie może się wyświetlić. Zgodę włączysz w ustawieniach powiadomień aplikacji.</string>
+    <string name="ui_settings_lock_card_open">Ustawienia powiadomienia karty</string>
+    <string name="ui_settings_weather_background">Tło pogodowe (ilustracja bieżącej pogody)</string>
+    <string name="ui_diag_never">jeszcze nie</string>
+    <string name="ui_diag_interval">Odświeżanie w tle co %1$s (gdy jest internet).</string>
+    <string name="ui_diag_last_success">Ostatnie udane odświeżenie w tle: %1$s</string>
+    <string name="ui_diag_last_attempt">Ostatnie uruchomienie: %1$s</string>
+    <string name="ui_diag_counts">Pominięte cykle (uśpienie przez system): %1$d · nieudane: %2$d</string>
+    <string name="ui_diag_last_error">Ostatni błąd (%1$s): %2$s</string>
+    <string name="ui_alerts_title">Powiadomienia i alerty</string>
+    <string name="ui_alerts_no_permission">Brak zgody na powiadomienia — alerty i poranny skrót nie mogą się wyświetlić.</string>
+    <string name="ui_alerts_open_notification_settings">Ustawienia powiadomień aplikacji</string>
+    <string name="ui_alerts_city">Miasto alertów (bez lokalizacji w tle)</string>
+    <string name="ui_alerts_city_active">Aktywne miasto</string>
+    <string name="ui_alerts_imgw">Nowe ostrzeżenia IMGW i wyższy stopień</string>
+    <string name="ui_alerts_rain">Nadchodzący deszcz</string>
+    <string name="ui_alerts_storm">Burza</string>
+    <string name="ui_alerts_ice">Gołoledź</string>
+    <string name="ui_alerts_quiet">Ciche godziny</string>
+    <string name="ui_alerts_quiet_hint">W cichych godzinach alerty czekają do rana; ostrzeżenia IMGW 3. stopnia przychodzą zawsze.</string>
+    <string name="ui_alerts_morning">Poranny skrót pogody</string>
+    <string name="ui_alerts_exact">Dokładna godzina skrótu</string>
+    <string name="ui_alerts_morning_hint">Bez „dokładnej godziny” system może przesunąć skrót o kilkanaście minut (oszczędzanie baterii).</string>
+    <string name="ui_share_route_label">Pogoda na trasie</string>
+    <string name="ui_studio_title">Widget Studio — własne widżety</string>
+    <string name="ui_city_backgrounds_title">Tła dla miast (na zamówienie)</string>
+</resources>

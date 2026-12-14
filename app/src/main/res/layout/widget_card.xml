@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Średni i Duży widżet: układ inspirowany kartą pogody Home Assistant (zegar, pasek godzin, paski zakresu dni). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_dark"
+    android:clipToOutline="true"
+    android:theme="@style/Theme.Pogodnik.Widget">
+
+    <!-- Tło pogodowe (zad. 4.4): zasób z APK ustawiany przez setImageViewResource — bez bitmapy w paczce RemoteViews. -->
+    <ImageView
+        android:id="@+id/widget_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/widget_scrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_scrim_dark"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Góra karty (jak karta pogody HA): z lewej ikona i DUŻA bieżąca temperatura + opis, z prawej zegar i data. -->
+        <LinearLayout
+            android:id="@+id/top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/icon"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="10dp"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter" />
+
+                    <TextView
+                        android:id="@+id/big_temp"
+                        style="@style/WidgetText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-light"
+                        android:includeFontPadding="false"
+                        android:maxLines="1"
+                        android:textSize="48sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/now_line"
+                    style="@style/WidgetText.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:orientation="vertical">
+
+                <TextClock
+                    android:id="@+id/clock"
+                    style="@style/WidgetText.Huge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:format12Hour="HH:mm"
+                    android:format24Hour="HH:mm"
+                    android:maxLines="1"
+                    android:textSize="34sp" />
+
+                <TextView
+                    android:id="@+id/warning"
+                    style="@style/WidgetText.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="#FFFF8A3D"
+                    android:visibility="gone" />
+
+                <TextClock
+                    android:id="@+id/date"
+                    style="@style/WidgetText.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:format12Hour="EEE, d MMMM"
+                    android:format24Hour="EEE, d MMMM"
+                    android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/divider_hours"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="6dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_divider" />
+
+        <LinearLayout
+            android:id="@+id/hours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+        <ImageView
+            android:id="@+id/divider_days"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="6dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_divider" />
+
+        <LinearLayout
+            android:id="@+id/days"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/footer"
+                style="@style/WidgetText.Small"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1" />
+
+            <TextView
+                android:id="@+id/action_next_city"
+                style="@style/WidgetText.Title"
+                android:layout_width="36dp"
+                android:layout_height="28dp"
+                android:contentDescription="@string/widget_next_city"
+                android:gravity="center"
+                android:text="@string/widget_symbol_next" />
+
+            <TextView
+                android:id="@+id/action_refresh"
+                style="@style/WidgetText.Title"
+                android:layout_width="36dp"
+                android:layout_height="28dp"
+                android:contentDescription="@string/widget_refresh"
+                android:gravity="center"
+                android:text="@string/widget_symbol_refresh" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

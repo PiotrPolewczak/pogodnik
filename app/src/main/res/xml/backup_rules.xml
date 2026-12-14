@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kopia zapasowa: tylko ustawienia i lista miast (DataStore). Klucze API (secrets/, szyfrowane kluczem
+     Android Keystore, którego nie da się przenieść) i tła miast (city-backgrounds/, duże pliki, eksport ZIP) — nigdy:
+     są poza białą listą include (lint zabrania <exclude> spoza ścieżki include). -->
+<full-backup-content>
+    <include domain="file" path="datastore/" />
+</full-backup-content>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Pogodnik" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <!-- Motyw kontekstu widżetów (TextClock dziedziczy z niego czcionkę). -->
+    <style name="Theme.Pogodnik.Widget" parent="android:Theme.DeviceDefault.DayNight" />
+</resources>

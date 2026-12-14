@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_small_label">Pogoda — mały</string>
+    <string name="widget_small_description">Ikona i temperatura; po powiększeniu opis i zakres dnia.</string>
+    <string name="widget_wide_label">Pogoda — pasek</string>
+    <string name="widget_wide_description">Bieżąca pogoda w pasku, po rozciągnięciu z najbliższymi godzinami.</string>
+    <string name="widget_medium_label">Pogoda — zegar i godziny</string>
+    <string name="widget_medium_description">Zegar, bieżąca pogoda i najbliższe godziny.</string>
+    <string name="widget_large_label">Pogoda — pełna karta</string>
+    <string name="widget_large_description">Zegar, godziny i kolejne dni z paskami zakresu temperatur.</string>
+    <string name="widget_studio_label">Pogoda — Widget Studio</string>
+    <string name="widget_studio_description">Własny układ z wierszy klocków (Ustawienia › Widget Studio).</string>
+    <string name="widget_refresh">Odśwież pogodę</string>
+    <string name="widget_next_city">Następne miasto</string>
+    <string name="widget_no_data">Otwórz aplikację, aby pobrać pogodę</string>
+    <string name="widget_updated">akt. %1$s</string>
+    <string name="widget_stale">nieaktualne · dane z %1$s</string>
+    <string name="widget_symbol_next" translatable="false">›</string>
+    <string name="widget_symbol_refresh" translatable="false">⟳</string>
+</resources>

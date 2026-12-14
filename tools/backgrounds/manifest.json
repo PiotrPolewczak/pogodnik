@@ -1,0 +1,724 @@
+{
+  "images": {
+    "z-image/overcast_night": {
+      "name": "overcast_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Dark overcast night, heavy low clouds faintly lit from below, charcoal and slate tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "bd679f24c50b3f33a0fe371de4aa0c0f",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_night.png"
+    },
+    "z-image/snow_day": {
+      "name": "snow_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Gentle snowfall, snow-covered fields and trees, soft white and pale blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "09a29d90c284787be79faff551290903",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_day.png"
+    },
+    "z-image/clear_day": {
+      "name": "clear_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Clear deep-blue sky, bright low sun near the top corner, crisp clean daylight. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "feee57738334906b6c5a0b5dde3b5bc0",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_day.png"
+    },
+    "z-image/thunderstorm_night": {
+      "name": "thunderstorm_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Night thunderstorm, dark sky, a bright distant lightning bolt illuminating the clouds. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "45a2bdb8c7caf530c6c4c13700599811",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_night.png"
+    },
+    "z-image/clear_night": {
+      "name": "clear_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Clear starry night sky, thin crescent moon, deep navy and indigo tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "94d8d1b2a8a6da8c8af1ee18a4afc3a0",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_night.png"
+    },
+    "z-image/partly_cloudy_day": {
+      "name": "partly_cloudy_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Blue sky with a few scattered soft cumulus clouds, sunlight breaking through. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "dbdaf171e3d4acca3f4b37ba73348eb3",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_day.png"
+    },
+    "z-image/partly_cloudy_night": {
+      "name": "partly_cloudy_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Moonlit night with scattered soft clouds lit by the moon, navy tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "d5ff5b0e2f0f0ccef6699d5f567edc33",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_night.png"
+    },
+    "z-image/overcast_day": {
+      "name": "overcast_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Uniform soft grey overcast sky, flat diffuse light, muted colours. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "aa405ddd8871b3cc766b9dc789148f23",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_day.png"
+    },
+    "z-image/fog_day": {
+      "name": "fog_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Dense fog, rows of trees fading into pale mist, very low contrast. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "6a580f72971b9428903cea95274da145",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_day.png"
+    },
+    "z-image/fog_night": {
+      "name": "fog_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Foggy night, dark trees dissolving into grey-blue mist, faint diffuse glow. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "eb5183a0cadadd4c5d800aa18b4264ec",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_night.png"
+    },
+    "z-image/drizzle_day": {
+      "name": "drizzle_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Light drizzle, damp air, soft grey sky, very fine rain, wet field. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "3e81a4cf05b3e88656aae61b317f5447",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_day.png"
+    },
+    "z-image/drizzle_night": {
+      "name": "drizzle_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Night drizzle, fine rain visible in a faint glow, dark blue-grey tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "92afc09e0a2f12eef2c7ace84aad0157",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_night.png"
+    },
+    "z-image/rain_day": {
+      "name": "rain_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Steady rain from dark grey clouds, visible rain streaks, puddles reflecting the sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "e55184cbf7fb0a5601f60e9bc528c35b",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_day.png"
+    },
+    "z-image/rain_night": {
+      "name": "rain_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Rainy night, dark clouds, rain streaks catching faint light, wet reflections. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "2fa012ff831cdc02dbd1c24fda98b1cd",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_night.png"
+    },
+    "z-image/freezing_precip_day": {
+      "name": "freezing_precip_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Freezing rain, ice-glazed branches and grass, cold blue-grey light. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "fced645701f61b84189412170d90b67a",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_day.png"
+    },
+    "z-image/freezing_precip_night": {
+      "name": "freezing_precip_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Icy night, frozen glazed branches glinting, cold dark blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "2000f8ec5e59a5d9755a8a6511d1132c",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_night.png"
+    },
+    "z-image/snow_night": {
+      "name": "snow_night",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Night time, dark sky, low light. Snowy night, falling snowflakes, snow-covered fields under a dark blue sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "5607d7270104c4d82f3b0631d72faa91",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_night.png"
+    },
+    "z-image/thunderstorm_day": {
+      "name": "thunderstorm_day",
+      "style": "painterly",
+      "model": "z-image",
+      "prompt": "Digital painting illustration with soft visible brush strokes, not a photograph. Daytime. Dramatic thunderstorm, towering dark cumulonimbus, a distant lightning bolt, heavy rain curtain. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric landscape illustration, soft muted palette, smooth gradients, subtle film grain, painterly digital art, low detail. Generic Central European lowland scenery: open fields, a line of trees, gentle distant hills. Only nature: sky, fields and trees. ",
+      "taskId": "64c63328ce4fbfe7d720808d7a55eb8a",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_day.png"
+    },
+    "z-image/photo:clear_day": {
+      "name": "clear_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Clear deep-blue sky, bright low sun near the top corner, crisp clean daylight. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "70b6122887dcf6b0eca2b9472e875913",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_day.png"
+    },
+    "z-image/photo:clear_night": {
+      "name": "clear_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Clear starry night sky, thin crescent moon, deep navy and indigo tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "9935d5d5dc2e35b6f001b7ad8f6f7122",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_night.png"
+    },
+    "z-image/photo:partly_cloudy_day": {
+      "name": "partly_cloudy_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Blue sky with a few scattered soft cumulus clouds, sunlight breaking through. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "aba46f36e430a942b97f5ba357de8f15",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_day.png"
+    },
+    "z-image/photo:partly_cloudy_night": {
+      "name": "partly_cloudy_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Moonlit night with scattered soft clouds lit by the moon, navy tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "c5910df9b1ceb94edc165cbaca5d3713",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_night.png"
+    },
+    "z-image/photo:overcast_day": {
+      "name": "overcast_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Uniform soft grey overcast sky, flat diffuse light, muted colours. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "4ba108a61d51aad9a0ffcd01621937ca",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_day.png"
+    },
+    "z-image/photo:overcast_night": {
+      "name": "overcast_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Dark overcast night, heavy low clouds faintly lit from below, charcoal and slate tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "de01364173f8b3056f001ad1915ed5f1",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_night.png"
+    },
+    "z-image/photo:fog_day": {
+      "name": "fog_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Dense fog, rows of trees fading into pale mist, very low contrast. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "d2cfa5f3f99aaeea1bf84d5505f67ec6",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_day.png"
+    },
+    "z-image/photo:fog_night": {
+      "name": "fog_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Foggy night, dark trees dissolving into grey-blue mist, faint diffuse glow. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "5d4af3d115c42ea9dc7ccf1e160f14c0",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_night.png"
+    },
+    "z-image/photo:drizzle_day": {
+      "name": "drizzle_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Light drizzle, damp air, soft grey sky, very fine rain, wet field. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "edf14e06910ed644c26395513bb20691",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_day.png"
+    },
+    "z-image/photo:drizzle_night": {
+      "name": "drizzle_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Night drizzle, fine rain visible in a faint glow, dark blue-grey tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "6e37de1be4c08945b1f20d3745732868",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_night.png"
+    },
+    "z-image/photo:rain_day": {
+      "name": "rain_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Steady rain from dark grey clouds, visible rain streaks, puddles reflecting the sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "e7789900ac4610170381191b4a75a22f",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_day.png"
+    },
+    "z-image/photo:rain_night": {
+      "name": "rain_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Rainy night, dark clouds, rain streaks catching faint light, wet reflections. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "505aac4b0fdf6974595b5f20173b64df",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_night.png"
+    },
+    "z-image/photo:freezing_precip_day": {
+      "name": "freezing_precip_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Freezing rain, ice-glazed branches and grass, cold blue-grey light. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "a0cf5bb959654946457cbb258551fbc2",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_day.png"
+    },
+    "z-image/photo:freezing_precip_night": {
+      "name": "freezing_precip_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Icy night, frozen glazed branches glinting, cold dark blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "b94d7bcccea7faa9be21e3139e38a034",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_night.png"
+    },
+    "z-image/photo:snow_day": {
+      "name": "snow_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Gentle snowfall, snow-covered fields and trees, soft white and pale blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "4a30e28b6499f4b0c92f0caad41ffe0f",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_day.png"
+    },
+    "z-image/photo:snow_night": {
+      "name": "snow_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Snowy night, falling snowflakes, snow-covered fields under a dark blue sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "7c9dd90e8f91e6f050b57cbc9e125cf8",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_night.png"
+    },
+    "z-image/photo:thunderstorm_day": {
+      "name": "thunderstorm_day",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Daytime. Dramatic thunderstorm, towering dark cumulonimbus, a distant lightning bolt, heavy rain curtain. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "e90a211c0f0cadf972ecb6c6bb7077e9",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_day.png"
+    },
+    "z-image/photo:thunderstorm_night": {
+      "name": "thunderstorm_night",
+      "style": "photo",
+      "model": "z-image",
+      "prompt": "Night time, dark sky, low light. Night thunderstorm, dark sky, a bright distant lightning bolt illuminating the clouds. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Realistic landscape photograph, natural colours, shallow depth, wide angle, gentle haze. Generic Central European countryside: meadows, a tree line and soft hills. Only nature. ",
+      "taskId": "beaa1172fa22f4b8b0efbb42fa7f7b2b",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_night.png"
+    },
+    "z-image/minimal:clear_day": {
+      "name": "clear_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Clear deep-blue sky, bright low sun near the top corner, crisp clean daylight. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "3b3e63c7889533efd2bab0577fcce275",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_day.png"
+    },
+    "z-image/minimal:clear_night": {
+      "name": "clear_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Clear starry night sky, thin crescent moon, deep navy and indigo tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "21879dbebfa0fe6be156bfa3f0171b6c",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_night.png"
+    },
+    "z-image/minimal:partly_cloudy_day": {
+      "name": "partly_cloudy_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Blue sky with a few scattered soft cumulus clouds, sunlight breaking through. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "70877bf3ff3a4e8c2be9b51fbe86264b",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_day.png"
+    },
+    "z-image/minimal:partly_cloudy_night": {
+      "name": "partly_cloudy_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Moonlit night with scattered soft clouds lit by the moon, navy tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "4bf8537f284516563ec36ee43a3ac93a",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_night.png"
+    },
+    "z-image/minimal:overcast_day": {
+      "name": "overcast_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Uniform soft grey overcast sky, flat diffuse light, muted colours. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "bb77bca31af9c38be12f25586dad9f4c",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_day.png"
+    },
+    "z-image/minimal:overcast_night": {
+      "name": "overcast_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Dark overcast night, heavy low clouds faintly lit from below, charcoal and slate tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "aed61214e4180283a42cb02da216b0d7",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_night.png"
+    },
+    "z-image/minimal:fog_day": {
+      "name": "fog_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Dense fog, rows of trees fading into pale mist, very low contrast. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "eee02aec905c352fae78c28507703a3f",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_day.png"
+    },
+    "z-image/minimal:fog_night": {
+      "name": "fog_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Foggy night, dark trees dissolving into grey-blue mist, faint diffuse glow. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "8f4e8f836ff44bf7c34ead38341e4614",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_night.png"
+    },
+    "z-image/minimal:drizzle_day": {
+      "name": "drizzle_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Light drizzle, damp air, soft grey sky, very fine rain, wet field. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "082538d800a6996e644bf78992f1745e",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_day.png"
+    },
+    "z-image/minimal:drizzle_night": {
+      "name": "drizzle_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Night drizzle, fine rain visible in a faint glow, dark blue-grey tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "3bfe0fe210d656f70c9292d49477674a",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_night.png"
+    },
+    "z-image/minimal:rain_day": {
+      "name": "rain_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Steady rain from dark grey clouds, visible rain streaks, puddles reflecting the sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "c3f7358a0ce3dfe8b46035c368734f78",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_day.png"
+    },
+    "z-image/minimal:rain_night": {
+      "name": "rain_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Rainy night, dark clouds, rain streaks catching faint light, wet reflections. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "b31708df4ed4638da0129d3408306238",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_night.png"
+    },
+    "z-image/minimal:freezing_precip_day": {
+      "name": "freezing_precip_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Freezing rain, ice-glazed branches and grass, cold blue-grey light. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "fff86a4a012ae4c938b4806a4a9484ad",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_day.png"
+    },
+    "z-image/minimal:freezing_precip_night": {
+      "name": "freezing_precip_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Icy night, frozen glazed branches glinting, cold dark blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "a227e78da025156b65bb4113c88b58c9",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_night.png"
+    },
+    "z-image/minimal:snow_day": {
+      "name": "snow_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Gentle snowfall, snow-covered fields and trees, soft white and pale blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "8bbd4b90877fc01213678673fa8755c4",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_day.png"
+    },
+    "z-image/minimal:snow_night": {
+      "name": "snow_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Snowy night, falling snowflakes, snow-covered fields under a dark blue sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "ce4b4dc057b2acb23ac6d8799caed892",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_night.png"
+    },
+    "z-image/minimal:thunderstorm_day": {
+      "name": "thunderstorm_day",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Daytime. Dramatic thunderstorm, towering dark cumulonimbus, a distant lightning bolt, heavy rain curtain. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "786522a49d9e88795cbe0beaa1913a7b",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_day.png"
+    },
+    "z-image/minimal:thunderstorm_night": {
+      "name": "thunderstorm_night",
+      "style": "minimal",
+      "model": "z-image",
+      "prompt": "Flat vector illustration, not a photograph. Night time, dark sky, low light. Night thunderstorm, dark sky, a bright distant lightning bolt illuminating the clouds. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Minimalist flat vector landscape, a few layered hill silhouettes, smooth colour gradients, geometric simplicity, no fine detail. ",
+      "taskId": "16290a163c3d518ff1fbbb263ccc5b4a",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_night.png"
+    },
+    "z-image/city:clear_day": {
+      "name": "clear_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Clear deep-blue sky, bright low sun near the top corner, crisp clean daylight. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "d637972e3f03931bfba4d6765b543910",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_day.png"
+    },
+    "z-image/city:clear_night": {
+      "name": "clear_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Clear starry night sky, thin crescent moon, deep navy and indigo tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "56d491d0f63c9bb23725f409fbe26b5b",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "clear_night.png"
+    },
+    "z-image/city:partly_cloudy_day": {
+      "name": "partly_cloudy_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Blue sky with a few scattered soft cumulus clouds, sunlight breaking through. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "f224b424107dcb36fd48f957dd8b8cb4",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_day.png"
+    },
+    "z-image/city:partly_cloudy_night": {
+      "name": "partly_cloudy_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Moonlit night with scattered soft clouds lit by the moon, navy tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "e48d48ab3a40de9cf5a7089ae1c7fc2f",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "partly_cloudy_night.png"
+    },
+    "z-image/city:overcast_day": {
+      "name": "overcast_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Uniform soft grey overcast sky, flat diffuse light, muted colours. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "1561d595fd67e91a718bf5d5ad882bec",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_day.png"
+    },
+    "z-image/city:overcast_night": {
+      "name": "overcast_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Dark overcast night, heavy low clouds faintly lit from below, charcoal and slate tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "b2e25669e10ad608e7f3737873cb98e7",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "overcast_night.png"
+    },
+    "z-image/city:fog_day": {
+      "name": "fog_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Dense fog, rows of trees fading into pale mist, very low contrast. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "f66fcbf7e1b32381b422e98ff86325bf",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_day.png"
+    },
+    "z-image/city:fog_night": {
+      "name": "fog_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Foggy night, dark trees dissolving into grey-blue mist, faint diffuse glow. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "afb52106c17ffd3586c13fdf9d0fd9a8",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "fog_night.png"
+    },
+    "z-image/city:drizzle_day": {
+      "name": "drizzle_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Light drizzle, damp air, soft grey sky, very fine rain, wet field. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "b72e1f7820a939ff8164d65ef9f0e491",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_day.png"
+    },
+    "z-image/city:drizzle_night": {
+      "name": "drizzle_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Night drizzle, fine rain visible in a faint glow, dark blue-grey tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "b03ba97675a5e5d33706ee2be1485979",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "drizzle_night.png"
+    },
+    "z-image/city:rain_day": {
+      "name": "rain_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Steady rain from dark grey clouds, visible rain streaks, puddles reflecting the sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "f0771a02ca9f11e7fb0a72609abef3f0",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_day.png"
+    },
+    "z-image/city:rain_night": {
+      "name": "rain_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Rainy night, dark clouds, rain streaks catching faint light, wet reflections. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "66523fc3edf28a720b91170b6e51c9ee",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "rain_night.png"
+    },
+    "z-image/city:freezing_precip_day": {
+      "name": "freezing_precip_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Freezing rain, ice-glazed branches and grass, cold blue-grey light. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "d0c9ec249e6019b0edbbda36badd8596",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_day.png"
+    },
+    "z-image/city:freezing_precip_night": {
+      "name": "freezing_precip_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Icy night, frozen glazed branches glinting, cold dark blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "d8fac5f811893d30ccbf12b861c28056",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "freezing_precip_night.png"
+    },
+    "z-image/city:snow_day": {
+      "name": "snow_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Gentle snowfall, snow-covered fields and trees, soft white and pale blue tones. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "29b4e91c0980c6e74575c86b70e22d55",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_day.png"
+    },
+    "z-image/city:snow_night": {
+      "name": "snow_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Snowy night, falling snowflakes, snow-covered fields under a dark blue sky. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "8ea13da4011933a5aa77c36e3b015f9c",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "snow_night.png"
+    },
+    "z-image/city:thunderstorm_day": {
+      "name": "thunderstorm_day",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Daytime. Dramatic thunderstorm, towering dark cumulonimbus, a distant lightning bolt, heavy rain curtain. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "8a52b23a949bae0d672a08a480d710ed",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_day.png"
+    },
+    "z-image/city:thunderstorm_night": {
+      "name": "thunderstorm_night",
+      "style": "city",
+      "model": "z-image",
+      "prompt": "Digital painting illustration, not a photograph. Night time, dark sky, low light. Night thunderstorm, dark sky, a bright distant lightning bolt illuminating the clouds. Full-bleed vertical image without border or frame. The upper two thirds is a calm, smooth, empty sky; the ground at the bottom is darker. Calm atmospheric illustration of a generic Central European city skyline seen from a distance: low roofs, a church tower and modern blocks as simple silhouettes along the bottom, soft painterly style. ",
+      "taskId": "ce79d9037a00f9c6e6aa6f2ad79e82a2",
+      "credits": 0.8,
+      "date": "2026-11-25",
+      "raw": "thunderstorm_night.png"
+    }
+  }
+}

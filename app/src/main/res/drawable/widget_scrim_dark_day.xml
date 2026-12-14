@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dzienne obrazy (jasne niebo, łąka, panorama miasta) są jaśniejsze od nocnych — mocniejsze przyciemnienie pod białym tekstem. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:angle="270" android:startColor="#99000000" android:centerColor="#80000000" android:endColor="#B3000000" />
+</shape>

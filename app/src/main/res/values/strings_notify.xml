@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notify_channel_lockscreen_name">Karta pogody na ekranie blokady</string>
+    <string name="notify_channel_lockscreen_desc">Ciche powiadomienie (bez dźwięku i wibracji) z aktualną pogodą, widoczne na ekranie blokady.</string>
+    <string name="notify_channel_morning_name">Poranny skrót pogodowy</string>
+    <string name="notify_channel_morning_desc">Codzienne podsumowanie pogody na nadchodzący dzień.</string>
+    <string name="notify_channel_rain_name">Alerty deszczowe</string>
+    <string name="notify_channel_rain_desc">Powiadomienia o nadchodzących opadach.</string>
+    <string name="notify_channel_storm_name">Alerty burzowe</string>
+    <string name="notify_channel_storm_desc">Powiadomienia o zbliżającej się burzy.</string>
+    <string name="notify_channel_ice_name">Gołoledź</string>
+    <string name="notify_channel_ice_desc">Powiadomienia o ryzyku oblodzenia i gołoledzi.</string>
+    <string name="notify_channel_imgw_name">Ostrzeżenia IMGW-PIB</string>
+    <string name="notify_channel_imgw_desc">Oficjalne ostrzeżenia meteorologiczne dla wybranego powiatu.</string>
+    <string name="notify_channel_city_bg_name">Generowanie teł miast</string>
+    <string name="notify_channel_city_bg_desc">Postęp generowania teł pogodowych dla wybranego miasta (kie.ai).</string>
+</resources>

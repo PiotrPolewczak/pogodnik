@@ -1,0 +1,50 @@
+# Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+local.properties
+.idea/
+.DS_Store
+build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Secrets & signing keys
+keystore.properties
+*.jks
+*.keystore
+*.p12
+# Klucze API narzędzi deweloperskich (np. kie.ai do generowania teł) — nigdy w repo ani w APK
+.kei_api_key
+*.api_key
+.env
+
+# APK / AAB artifacts (w tym referencyjne pliki APK poza repo)
+*.apk
+*.apks
+*.aab
+
+# Temp / IDE
+*.log
+*.swp
+*~
+
+# Zrzuty referencyjne użytkownika w katalogu głównym (np. styl Home Assistant)
+/*.png
+
+# Surowe obrazy i paczki ZIP z generatora teł (do aplikacji trafiają tylko WebP w res/drawable-nodpi)
+/tools/backgrounds/raw/
+/tools/backgrounds/packs/
+
+# Python (narzędzia deweloperskie)
+__pycache__/
+*.pyc
+.ors_api_key
+
+# Tokeny i klucze lokalne
+.github_token
+*.token
+.*_token

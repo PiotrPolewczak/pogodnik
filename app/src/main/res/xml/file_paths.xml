@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Udostępnienie wyłącznie lokalnych obrazów teł miejskich (tylko do odczytu) dla RemoteViews widżetów. -->
+<paths>
+    <files-path
+        name="city_backgrounds"
+        path="city-backgrounds/" />
+</paths>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Review 🔴1: tła stylów (bg_photo_*, bg_minimal_*, bg_city_*) i poziome kadry widżetów (*_w) są wyszukiwane po nazwie
+  (Resources.getIdentifier w BackgroundStyles) — shrinker zasobów buildu release usuwał je (zostawało 18 ze 144).
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/bg_*" />

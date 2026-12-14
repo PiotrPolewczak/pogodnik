@@ -1,0 +1,16 @@
+[
+  {
+    "versionCode": 1,
+    "versionName": "0.1.0",
+    "date": "2026-11-25",
+    "changes": [
+      "Prognoza z Open-Meteo (ICON, ECMWF, GFS), MET Norway i eksperymentalnie ICM UM; tryb scalony i porównanie modeli",
+      "Ostrzeżenia IMGW dla powiatu, jakość powietrza GIOŚ, pomiary stacji synoptycznych",
+      "Adaptacyjny ekran pod Galaxy Z Fold 6 z edytorem kafelków i tłami pogodowymi",
+      "Widżety w stylu karty Home Assistant, karta pogody na ekranie blokady",
+      "Odświeżanie w tle, alerty (deszcz, burza, gołoledź, IMGW) i poranny skrót",
+      "Pogoda na trasie z linku Google Maps",
+      "Mapy Windy i Airly"
+    ]
+  }
+]

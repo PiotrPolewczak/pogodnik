@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="WidgetText">
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="WidgetText.Small">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">#B3FFFFFF</item>
+    </style>
+    <style name="WidgetText.Body">
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="WidgetText.Title">
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="WidgetText.Huge">
+        <item name="android:textSize">44sp</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+</resources>

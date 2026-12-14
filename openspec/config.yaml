@@ -1,0 +1,10 @@
+schema: spec-driven
+
+context: |
+  Language: pl
+  All artifacts must be written in pl.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  Project: Aplikacja pogodowa „Pogodnik” (`pl.pogodnik`) na Androida (Kotlin 2.x, Jetpack Compose, Material 3 Adaptive, natywne RemoteViews + Canvas dla wykresów/ikon) zoptymalizowana pod Samsung Galaxy Z Fold 6 (Android 17 / API 37, One UI 9, bez Good Lock; ekran zewnętrzny i rozłożony ekran główny, widżety ekranu startowego oraz ekranu blokady One UI 9 / karta powiadomienia).
+  SDK & Architecture: minSdk = 33 (Android 13+), compileSdk = 37, targetSdk = 37, ręczne DI (AppContainer w Application), DataStore Preferences (ustawienia) + pliki JSON (migawki pogody offline), brak zewnętrznej telemetrii.
+  Data sources: Wyłącznie publiczne, darmowe API bez kluczy dewelopera w czasie działania — szkielet wielomodelowy Open-Meteo (ECMWF IFS, ICON seamless, GFS, Air Quality, Geocoding) + IMGW-PIB (oficjalne danepubliczne.imgw.pl synop i warningsmeteo + offline GeoJSON powiatów TERYT z PRG GUGiK; nieoficjalne meteo.imgw.pl wyłącznie za feature flagą) + GIOŚ PJP (stacje, sensory, odczyty, aqindex) + MET Norway tylko w wariancie `direct` + Nominatim / Android Geocoder + opcjonalne trasy OpenRouteService (klucz użytkownika) lub własny serwer OSRM + mapy Windy/Airly otwierane w przeglądarce (Custom Tabs, bez osadzania). Warunki usług i licencje zasobów: ASSETS-LICENSE.md.
+  Architecture policy: Własny, oryginalny kod Kotlin/Compose (Apache-2.0), własne ikony wektorowe, własny klucz podpisujący release; dwa warianty dystrybucji: `play` (Google Play) i `direct` (GitHub Releases z aktualizacjami OTA).

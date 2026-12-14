@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wariant Direct (GitHub Releases / sideload): aktualizacje OTA i opcjonalna „dokładna godzina” porannego skrótu. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Poranny skrót: opcjonalna dokładna godzina (bez USE_EXACT_ALARM). -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <!-- Instalacja aktualizacji z repozytorium przez PackageInstaller. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application>
+        <receiver
+            android:name=".update.InstallStatusReceiver"
+            android:exported="false" />
+    </application>
+
+</manifest>
